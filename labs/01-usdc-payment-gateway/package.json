@@ -1,0 +1,1 @@
+{"description":"Lab 01: accounting-safe USDC payment gateway on Arc Testnet (chain 5042002). Zero dependencies, Node 22+.","license":"MIT","name":"arc-lab-01-usdc-payment-gateway","scripts":{"demo":"node src/demo.js","test":"node --test"},"type":"module","version":"0.1.0"}

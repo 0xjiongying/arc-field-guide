@@ -1,0 +1,31 @@
+metric,category,definition,source_of_truth,target,current_value
+checker_releases,technical,Public releases of dual-interface checker library with changelog and passing CI,GitHub repo releases page,1 by Day 30,0
+checker_fixtures_passing,technical,Documented dual-interface failure modes encoded as tests and passing in CI,GitHub Actions CI on main branch,7 fixtures passing,0
+lab01_clone_to_test_minutes,technical,Measured minutes from fresh clone to Lab 01 tests passing on a clean machine,Dated timed-run note in repo research/,<=30 minutes,TBD
+upstream_prs_opened,technical,PRs opened to circlefin sample/skills repos after live defect verification,GitHub PR URLs logged with dates,3 by Day 30,0
+upstream_prs_merged,ecosystem_impact,Upstream PRs merged by maintainers (not merely opened),GitHub PR state at review time,1 by Day 30,0
+docs_feedback_items_filed,ecosystem_impact,Dated docs/tooling feedback items filed via official route with repro evidence,Issue/feedback URLs or dated submission notes,3 by Day 30,0
+own_critical_defects_open,technical,Open critical correctness/security defects in own artifacts,GitHub issues labelled critical in own repo,0,0
+lab01_completions_en,ecosystem_impact,Builders reporting reproduced Lab 01 run with evidence (testnet tx or repo link); views do not count,Dated completion log with evidence links,5 by Day 30,0
+lab01_completions_vn,ecosystem_impact,Vietnamese-edition Lab 01 completions with same evidence standard,Dated completion log with evidence links,3 by Day 30,0
+checker_external_reuse,ecosystem_impact,External repos/projects documented as depending on or integrating the checker,Dependent repo URLs logged with dates,1 by Day 30,0
+corrections_received,ecosystem_impact,Community corrections submitted to guide/Map/checker,GitHub issues/PRs and corrections log,5 by Day 30,0
+corrections_merged,ecosystem_impact,Corrections verified and merged with credit,GitHub merged PRs / corrections log,3 by Day 30,0
+map_entries_total,ecosystem_impact,Ecosystem Map v0 entries published (breadth only; not a quality claim),ecosystem-map/data/projects.json in repo,30-50 at v0 publish,0
+map_entries_verified_30d_pct,ecosystem_impact,Percent of Map entries with evidence verified within previous 30 days,verified-date fields in projects.json,100% at publish; >=90% monthly,TBD
+map_status_error_rate_pct,ecosystem_impact,Percent of Map entries found with wrong live/testnet/announced status per review,Corrections log vs entries reviewed,<10%,TBD
+feedback_memos_delivered,ecosystem_impact,Dated builder-feedback memos delivered to DevRel or VN chapter,Dated memo copies in repo research/,1 by Day 30,0
+accepted_answers,ecosystem_impact,Arc House forum answers marked Accepted Answer (30 pts each; max 1 per 24h per rules),Arc House profile as displayed,2 by Day 30,0
+arc_house_points,reputation,Architect points balance exactly as displayed in Arc House; no monetary value claimed,Arc House points dashboard (screenshot/date logged),TBD after joining; Author=500 if credited,TBD
+author_posts_accepted,reputation,Original articles accepted/published as Arc House Author content (500 pts per rules if credited),Arc House published post URL,1 by Day 30,0
+monthly_chapter_contributor_months,reputation,Months credited as Monthly Chapter Contributor (1000 pts/month per rules if credited),Arc House profile as displayed,0-1 in first 30 days; no guarantee,0
+badges_held,reputation,Badges officially displayed on Arc House profile (record names verbatim only when displayed),Arc House profile as displayed,TBD after joining,TBD
+event_speaker_sessions,reputation,Sessions delivered as event speaker (500 pts per rules if credited),Arc House event page / dated session note,1 by Day 30,0
+vn_office_hours_demos,reputation,Demos/feedback sessions delivered at Vietnam Office Hours by invitation/agreement,Arc House Vietnam event listing or dated session note,1 by Day 30,0
+grant_readiness_pct,reputation,Percent of grant/microgrant readiness checklist complete (working product; video demo; roadmap; milestones),Readiness checklist in repo research/,100% readiness by Day 30,0
+grant_applications_submitted,reputation,Applications submitted only to verified-open grant/microgrant rounds,Submission confirmation dated note,0-1; only if round verified open,0
+github_stars,distribution,DIAGNOSTIC ONLY: repo stars; never counted as impact,GitHub repo page,No target,0
+chapter_views,distribution,DIAGNOSTIC ONLY: guide chapter views; never counted as learning,Site analytics if enabled else TBD,No target,TBD
+x_thread_impressions,distribution,DIAGNOSTIC ONLY: X impressions; never counted as impact; no engagement farming,X analytics as displayed,No target,0
+arc_house_post_views,distribution,DIAGNOSTIC ONLY: Arc House post views as displayed; never counted as impact,Arc House post page as displayed,No target,TBD
+weekly_reviews_completed,technical,Weekly 15-minute dashboard reviews completed on schedule,Dated review notes,4 in 30 days,0

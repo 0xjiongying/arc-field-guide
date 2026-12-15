@@ -11,7 +11,7 @@ The official Arc ecosystem directory lists who is building. This map answers a h
 
 ## Entry requirements
 
-Every entry in `data/projects.json` carries: name, category, problem, users, Arc's role, status, evidence URL, verified date, docs/code links. Entries without dated evidence do not ship.
+Every entry in `data/projects.json` carries: name, category, status, summary, evidence URL, and verified date. Entries without dated primary evidence do not ship. (Problem/users/Arc's-role/docs fields are planned for a later version; v0 ships the schema above.)
 
 ## Corrections
 

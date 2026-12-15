@@ -30,4 +30,4 @@ HTTPS clone is preferable in public sample READMEs because it does not require t
 ## Status
 
 - Defects: **verified present** 2026-12-15.
-- Issues/PRs: not yet filed. Filing requires Sophia's GitHub account; drafts should reference this evidence and keep each PR to the single README fix.
+- **Update 2026-12-15 (later same day): equivalent clone-URL fix PRs already exist upstream, unmerged** — arc-escrow [#31](https://github.com/circlefin/arc-escrow/pull/31) and [#16](https://github.com/circlefin/arc-escrow/pull/16), arc-fintech [#38](https://github.com/circlefin/arc-fintech/pull/38), arc-p2p-payments [#9](https://github.com/circlefin/arc-p2p-payments/pull/9) (opened May–Jul 2026). Do not file duplicate PRs; support or comment on the existing ones instead. Sophia's forks carry the README fixes locally; no upstream PRs from her are open. The arc-p2p-payments private-registry token question remains unanswered and belongs in a separate issue.

@@ -28,13 +28,13 @@ Hai hệ quả trực tiếp:
 
 ## Sự kiện Transfer: chỉ đếm một luồng
 
-Mọi chuyển động USDC đều phát ra một native Transfer log (18 thập phân) từ system emitter `0xfffffffffffffffffffffffffffffffffffffffe`. Transfer ERC-20 phát thêm một Transfer log 6 thập phân từ contract USDC. Một khoản thanh toán, hai log.
+Mọi lần gửi USDC, transfer ERC-20, mint và burn đều phát ra một native Transfer log (18 thập phân) từ system emitter `0xfffffffffffffffffffffffffffffffffffffffe`. Transfer ERC-20 phát thêm một Transfer log 6 thập phân từ contract USDC. Một khoản thanh toán, hai log. Ngoại lệ là khấu trừ gas: không phát ra event nào ([Stablecoin native model](https://docs.arc.io/arc/concepts/stablecoin-native-model)).
 
 Phát hiện tiền nạp phải chỉ index luồng system-emitter và ghi nhận giá trị thô 18 thập phân. Index cả hai luồng sẽ ghi nhận gấp đôi mọi khoản nạp ERC-20; cắt xuống 6 thập phân trước khi ghi nhận sẽ thiếu dust ở mọi khoản nạp ([Exchange deposits](https://docs.arc.io/integrate/exchanges/deposits)). Lab 01 triển khai đúng quy tắc này và test của nó chứng minh log thứ hai bị bỏ qua.
 
 ## Sàn phí (fee floor)
 
-Fee market của Arc dùng EIP-1559 với EWMA smoothing cho base fee, sàn base fee tối thiểu 20 Gwei do protocol ép, và trần cứng 20,000 Gwei ([Gas and fees](https://docs.arc.io/arc/references/gas-and-fees)). Cái bẫy thực tế: giao dịch gửi với `maxFeePerGas` dưới sàn 20 Gwei bị mempool từ chối mà không có error receipt. Mặc định của Ethereum và L2 thường nằm dưới sàn này, nên logic phí port sang sẽ fail lặng lẽ — giao dịch đơn giản là không bao giờ lên chain. Luôn clamp `maxFeePerGas` tối thiểu 20 Gwei trước khi gửi.
+Fee market của Arc dùng EIP-1559 với EWMA smoothing cho base fee, sàn base fee tối thiểu 20 Gwei do protocol ép, và trần cứng 20,000 Gwei ([Gas and fees](https://docs.arc.io/arc/references/gas-and-fees)). Cái bẫy thực tế: giao dịch gửi với `maxFeePerGas` dưới sàn 20 Gwei có thể pending vô hạn, fail với lỗi `transaction underpriced`, hoặc bị rớt lặng lẽ mà không có error receipt ([Wallet integration](https://docs.arc.io/integrate/wallets)). Mặc định của Ethereum và L2 thường nằm dưới sàn này, nên logic phí port sang có thể fail lặng lẽ. Luôn clamp `maxFeePerGas` tối thiểu 20 Gwei trước khi gửi.
 
 Phí tính bằng USDC, nên ước tính phí là phép tính đô-la: một transfer 21,000 gas ở sàn 20 Gwei tốn 0.000420 USDC. Dễ dự đoán không có nghĩa là cố định — base fee vẫn di chuyển theo tải — mà là tính theo đơn vị người dùng đã cầm sẵn.
 

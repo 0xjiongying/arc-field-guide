@@ -90,7 +90,7 @@ export function reconcileBalance({ nativeBalance, erc20Balance }) {
 
 /**
  * Estimate the fee for a transfer, clamping maxFeePerGas to the 20 gwei
- * floor. Below-floor transactions are dropped with no error receipt.
+ * floor. Below-floor transactions may pend, fail, or drop silently.
  * Fee is denominated in USDC because USDC is Arc's native gas token:
  * fee_native_units = gasUnits * maxFeePerGasGwei * 1e9.
  */

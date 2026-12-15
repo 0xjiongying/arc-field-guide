@@ -1,1 +1,98 @@
-[{"category":"Lending","evidenceUrl":"https://www.arc.io/blog/why-aave-is-building-its-next-generation-of-markets-on-arc","name":"Aave V4","status":"live","summary":"Lending markets live on Arc mainnet since September 16, 2026, with USDC, EURC, cirBTC, and WETH available from launch, per official Arc blog.","verifiedDate":"2026-12-15"},{"category":"Lending","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Morpho","status":"live","summary":"Anchors onchain credit markets on Arc at mainnet launch alongside Aave, per official Arc launch post; Earn Kit routes through Morpho.","verifiedDate":"2026-12-15"},{"category":"Trading","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Uniswap","status":"live","summary":"Named as a trading and liquidity anchor at Arc mainnet launch in the official launch post. Version-level detail UNVERIFIED from primary sources.","verifiedDate":"2026-12-15"},{"category":"FX / Stablecoins","evidenceUrl":"https://www.arc.io/blog/stablefx-is-live-on-arc-always-on-fx-is-here","name":"StableFX","status":"live","summary":"Institutional onchain FX engine built on Arc, described by Arc as live on Arc with payment-versus-payment settlement. Vetted counterparties; not a retail DEX.","verifiedDate":"2026-12-15"},{"category":"Payments","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Circle Payments Network (CPN)","status":"live","summary":"Stablecoin settlement network integrated natively into Arc at mainnet launch, per official Arc post. Permissioned and eligibility-gated, not a permissionless developer API.","verifiedDate":"2026-12-15"},{"category":"Developer tools","evidenceUrl":"https://docs.arc.io/app-kit","name":"Arc App Kits","status":"live","summary":"SDK suite (Send, Bridge, Swap, Unified Balance, Onramp, Earn, Borrow) with Arc support documented in Arc docs; Onramp, Earn, and Borrow described as live on Arc.","verifiedDate":"2026-12-15"},{"category":"Agentic commerce","evidenceUrl":"https://www.circle.com/blog/nanopayments-powered-by-circle-gateway-is-now-live-on-mainnet","name":"Gateway Nanopayments","status":"live","summary":"Gas-free USDC nanopayments down to $0.000001 with batched settlement, described by Circle as live on mainnet; Arc is among Gateway-supported chains in current docs.","verifiedDate":"2026-12-15"},{"category":"Developer tools","evidenceUrl":"https://docs.arc.io/ai/arc-studio","name":"Arc Studio","status":"testnet","summary":"AI coding agent for onchain apps; product is live, but it deploys to testnet only by design and does not submit mainnet transactions on the developer's behalf.","verifiedDate":"2026-12-15"},{"category":"Agentic commerce","evidenceUrl":"https://docs.arc.io/arc/references/contract-addresses","name":"ERC-8183 Agentic Commerce (reference implementation)","status":"testnet","summary":"Job escrow reference implementation documented on Arc Testnet only. No canonical Arc mainnet deployment verified as of the verified date.","verifiedDate":"2026-12-15"},{"category":"Trading","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Synthra","status":"announced","summary":"Described in official Arc copy as developing an Arc-native trading layer. Portal listing alone is not treated as evidence of full liveness.","verifiedDate":"2026-12-15"},{"category":"Exchanges","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Coinbase (exchange support)","status":"announced","summary":"Official Arc launch post lists other exchanges as live on Arc and Coinbase as will be live soon. Labeled announced until live evidence is verified.","verifiedDate":"2026-12-15"},{"category":"Payments","evidenceUrl":"https://www.arc.io/blog/arc-economic-os-internet","name":"Wirex","status":"announced","summary":"Named among payments firms that will be enabling settlement on Arc in the official launch post. Future tense in the primary source, so labeled announced.","verifiedDate":"2026-12-15"}]
+[
+  {
+    "category": "Lending",
+    "evidenceUrl": "https://www.arc.io/blog/why-aave-is-building-its-next-generation-of-markets-on-arc",
+    "name": "Aave V4",
+    "status": "live",
+    "summary": "Lending markets live on Arc mainnet since September 16, 2026, with USDC, EURC, cirBTC, and WETH available from launch, per official Arc blog.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Lending",
+    "evidenceUrl": "https://www.arc.io/blog/arc-economic-os-internet",
+    "name": "Morpho",
+    "status": "live",
+    "summary": "Anchors onchain credit markets on Arc at mainnet launch alongside Aave, per official Arc launch post; Earn Kit routes through Morpho.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Trading",
+    "evidenceUrl": "https://blog.uniswap.org/uniswap-is-live-on-arc",
+    "name": "Uniswap",
+    "status": "live",
+    "summary": "Uniswap v2, v3, v4 and UniswapX live on Arc, per Uniswap's own post (published September 16, 2026, updated October 30, 2026).",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "FX / Stablecoins",
+    "evidenceUrl": "https://www.arc.io/blog/stablefx-is-live-on-arc-always-on-fx-is-here",
+    "name": "StableFX",
+    "status": "live",
+    "summary": "Institutional onchain FX engine built on Arc, described by Arc as live on Arc with payment-versus-payment settlement. Vetted counterparties; not a retail DEX.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Payments",
+    "evidenceUrl": "https://www.arc.io/blog/arc-economic-os-internet",
+    "name": "Circle Payments Network (CPN)",
+    "status": "live",
+    "summary": "Stablecoin settlement network integrated natively into Arc at mainnet launch, per official Arc post. Permissioned and eligibility-gated, not a permissionless developer API.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Developer tools",
+    "evidenceUrl": "https://docs.arc.io/app-kit/references/supported-blockchains",
+    "name": "Arc App Kits",
+    "status": "live",
+    "summary": "SDK suite (Send, Bridge, Swap, Unified Balance, Onramp, Earn, Borrow) with Arc support documented in Arc docs; Onramp, Earn, and Borrow described as live on Arc.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Agentic commerce",
+    "evidenceUrl": "https://developers.circle.com/gateway-nanopayments/supported-networks",
+    "name": "Gateway Nanopayments",
+    "status": "live",
+    "summary": "Gas-free USDC nanopayments down to $0.000001 with batched settlement; Circle's supported-networks docs list Arc among supported chains for USDC nanopayments, with EURC and cirBTC nanopayments including Arc.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Developer tools",
+    "evidenceUrl": "https://docs.arc.io/ai/arc-studio",
+    "name": "Arc Studio",
+    "status": "testnet",
+    "summary": "AI coding agent for onchain apps; product is live, but it deploys to testnet only by design and does not submit mainnet transactions on the developer's behalf.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Agentic commerce",
+    "evidenceUrl": "https://docs.arc.io/arc/references/contract-addresses",
+    "name": "ERC-8183 Agentic Commerce (reference implementation)",
+    "status": "testnet",
+    "summary": "Job escrow reference implementation documented on Arc Testnet only. No canonical Arc mainnet deployment verified as of the verified date.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Trading",
+    "evidenceUrl": "https://docs.synthra.org/docs/contract-addresses",
+    "name": "Synthra",
+    "status": "live",
+    "summary": "Synthra V3.1 and Launchpad V2 deployed on Arc mainnet (chain ID 5042) with factory/router addresses in its own contract-address docs; governance contracts described as live on Arc mainnet. Liquidity depth not assessed \u2014 liveness only.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Exchanges",
+    "evidenceUrl": "https://www.arc.io/blog/arc-economic-os-internet",
+    "name": "Coinbase (exchange support)",
+    "status": "announced",
+    "summary": "Status UNVERIFIED due to conflicting primary sources: Arc's launch post says Coinbase will be live soon, while Circle's same-day release lists Coinbase among exchanges giving access to Arc, and Coinbase's USDC page lists an Arc network. No Coinbase announcement of live Arc deposits/withdrawals verified as of 2026-12-15, so labeled announced.",
+    "verifiedDate": "2026-12-15"
+  },
+  {
+    "category": "Payments",
+    "evidenceUrl": "https://www.prnewswire.com/news-releases/wirex-one-launches-publicly-on-arc-bringing-stablecoin-private-banking-to-the-mass-affluent-market-302880700.html",
+    "name": "Wirex",
+    "status": "live",
+    "summary": "Wirex One launched publicly on Arc mainnet on September 16, 2026 as a day-one launch partner, per Wirex's own release; Arc available as settlement layer via Wirex API. Jurisdiction and card-availability caveats apply.",
+    "verifiedDate": "2026-12-15"
+  }
+]

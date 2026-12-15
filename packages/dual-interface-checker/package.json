@@ -1,1 +1,17 @@
-{"bin":{"arc-dual-check":"bin/cli.js"},"description":"Checks for Arc USDC dual-interface accounting pitfalls: one balance, 18-decimal native interface, 6-decimal ERC-20 interface.","license":"MIT","main":"src/index.js","name":"@arc-field-guide/dual-interface-checker","scripts":{"test":"node --test"},"type":"module","version":"0.1.0"}
+{
+  "bin": {
+    "arc-dual-check": "bin/cli.js"
+  },
+  "description": "Checks for Arc USDC dual-interface accounting pitfalls: one balance, 18-decimal native interface, 6-decimal ERC-20 interface.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "name": "@arc-field-guide/dual-interface-checker",
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "engines": {
+    "node": ">=22"
+  }
+}

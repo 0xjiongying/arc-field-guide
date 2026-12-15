@@ -8,9 +8,9 @@ The official [Arc ecosystem directory](https://www.arc.io/ecosystem) lists who i
 
 Status labels follow the verb tense of the primary source:
 
-- **live** — official Arc or Circle source describes it as live on Arc mainnet.
+- **live** — a primary source (official Arc/Circle, or the project's own docs/release) describes it as live on Arc mainnet.
 - **testnet** — deployed on Arc Testnet only, or (Arc Studio) a live product that deploys to testnet only by design.
-- **announced** — official source uses future tense ("will be enabling", "will be live soon", "developing"). Announced is not live.
+- **announced** — primary sources use future tense ("will be live soon") or conflict, with no confirmed live evidence yet. Announced is not live.
 - **experimental** — prototype or research code.
 
 A directory listing is not evidence of liveness. Every entry in [`data/projects.json`](data/projects.json) carries an evidence URL and a verified date. Entries without dated primary evidence do not ship. See [METHODOLOGY.md](METHODOLOGY.md).
@@ -28,11 +28,11 @@ A directory listing is not evidence of liveness. Every entry in [`data/projects.
 | Gateway Nanopayments | Agentic commerce | live |
 | Arc Studio | Developer tools | testnet |
 | ERC-8183 reference implementation | Agentic commerce | testnet |
-| Synthra | Trading | announced |
+| Synthra | Trading | live |
 | Coinbase (exchange support) | Exchanges | announced |
-| Wirex | Payments | announced |
+| Wirex | Payments | live |
 
-Full summaries and evidence links are in [`data/projects.json`](data/projects.json). This is a deliberately small v0: honesty over count. The official launch post names 100+ builders; each will be added only with per-project dated evidence, not by copying the directory.
+Full summaries and evidence links are in [`data/projects.json`](data/projects.json). Current count: 9 live, 2 testnet, 1 announced. This is a deliberately small v0: honesty over count. The official launch post names builders across many categories; each will be added only with per-project dated evidence, not by copying the directory.
 
 ## Corrections
 

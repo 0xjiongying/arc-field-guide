@@ -25,7 +25,7 @@ node bin/cli.js fee 1
 
 Arc's official documentation is deep but reference-heavy. Builders still hit the same practical gaps: USDC's one-balance/two-interface accounting model (18-decimal native vs 6-decimal ERC-20), fee-floor behavior, deterministic-finality settlement patterns, and knowing which ecosystem projects are actually live on mainnet versus announced or testnet-only.
 
-The Field Guide connects fundamentals, architecture, developer workflows, and practical applications into one learning path — with every load-bearing claim sourced and every feature labeled by status: live, testnet, planned, or experimental.
+The Field Guide connects fundamentals, architecture, developer workflows, and practical applications into one learning path — with load-bearing claims sourced, features labeled by status — live, testnet, planned, or experimental — and corrections credited.
 
 ## First release (thin slice) — available
 
@@ -33,7 +33,7 @@ The Field Guide connects fundamentals, architecture, developer workflows, and pr
 - [x] Chapter: [Mainnet production readiness](guide/mainnet-production-readiness.md)
 - [x] Lab 01: [Accounting-safe USDC payment gateway](labs/01-usdc-payment-gateway/) — runnable, tested, testnet only
 - [x] [Dual-interface checker](packages/dual-interface-checker/) library + CLI
-- [x] [Verified-status Ecosystem Map v0](ecosystem-map/) — 12 evidence-dated entries
+- [x] [Verified-status Ecosystem Map v0](ecosystem-map/) — 12 evidence-dated entries (9 live, 2 testnet, 1 announced)
 - [x] Vietnamese edition: [Kế toán USDC Dual-Interface trên Arc](guide/vi/dual-interface-accounting.md)
 
 The full seven-part guide and five labs are the multi-quarter program this slice must prove before expansion.

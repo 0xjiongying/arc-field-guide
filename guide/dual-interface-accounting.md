@@ -28,13 +28,13 @@ Two consequences follow immediately:
 
 ## Transfer events: count one stream
 
-Every USDC movement emits a native Transfer log (18 decimals) from the system emitter address `0xfffffffffffffffffffffffffffffffffffffffe`. ERC-20 transfers additionally emit a 6-decimal Transfer log from the USDC contract. One payment, two logs.
+Every USDC send, ERC-20 transfer, mint, and burn emits a native Transfer log (18 decimals) from the system emitter address `0xfffffffffffffffffffffffffffffffffffffffe`. ERC-20 transfers additionally emit a 6-decimal Transfer log from the USDC contract. One payment, two logs. Gas deductions are the exception: they emit no event ([Stablecoin native model](https://docs.arc.io/arc/concepts/stablecoin-native-model)).
 
 Deposit detection must index only the system-emitter stream and credit raw 18-decimal values. Indexing both streams double-credits every ERC-20 deposit; truncating to 6 decimals before crediting under-credits by dust on every deposit ([Exchange deposits](https://docs.arc.io/integrate/exchanges/deposits)). Lab 01's receipt verification implements exactly this rule and its tests prove the second log is ignored.
 
 ## The fee floor
 
-Arc's fee market uses EIP-1559 pricing with exponentially weighted moving average (EWMA) smoothing, a protocol-enforced minimum base fee of 20 Gwei, and a hard ceiling of 20,000 Gwei ([Gas and fees](https://docs.arc.io/arc/references/gas-and-fees)). The practical trap: transactions submitted with `maxFeePerGas` below the 20 Gwei floor are rejected by the mempool with no error receipt. Ethereum and L2 defaults often sit below this floor, so ported fee logic fails silently — the transaction simply never lands. Clamp `maxFeePerGas` to at least 20 Gwei before submission, every time.
+Arc's fee market uses EIP-1559 pricing with exponentially weighted moving average (EWMA) smoothing, a protocol-enforced minimum base fee of 20 Gwei, and a hard ceiling of 20,000 Gwei ([Gas and fees](https://docs.arc.io/arc/references/gas-and-fees)). The practical trap: transactions submitted with `maxFeePerGas` below the 20 Gwei floor may remain pending indefinitely, fail as `transaction underpriced`, or be silently dropped with no error receipt ([Wallet integration](https://docs.arc.io/integrate/wallets)). Ethereum and L2 defaults often sit below this floor, so ported fee logic can fail silently. Clamp `maxFeePerGas` to at least 20 Gwei before submission, every time.
 
 Fees are denominated in USDC, so fee estimation is dollar arithmetic: a 21,000-gas transfer at the 20 Gwei floor costs 0.000420 USDC. Predictable does not mean constant — the base fee still moves with load — but it means denominated in the unit your users already hold.
 
@@ -47,7 +47,7 @@ Each of these is documented in official integration guidance and encoded as a fi
 3. **Dust invisibility** — trusting `balanceOf()` as complete truth while sub-1e-6 amounts exist natively.
 4. **Double-counted deposits** — indexing both Transfer streams for the same movement.
 5. **Deposit under-crediting** — truncating 18-decimal deposit amounts to 6 decimals before crediting.
-6. **Silent fee-floor drop** — submitting below 20 Gwei and debugging a transaction that was never accepted.
+6. **Silent fee-floor drop** — submitting below 20 Gwei and debugging a transaction that may never be accepted.
 7. **Allowance misconception** — presenting an ERC-20 allowance as a cap on total USDC spending.
 
 ## What builders can take from it

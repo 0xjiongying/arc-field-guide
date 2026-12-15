@@ -78,8 +78,9 @@ export function filterDepositLogs(logs) {
 }
 
 /**
- * Fee-floor check: transactions with maxFeePerGas below 20 gwei are rejected
- * by the mempool with no error receipt. Ethereum/L2 defaults often sit below
+ * Fee-floor check: transactions with maxFeePerGas below 20 gwei may remain
+ * pending indefinitely, fail as `transaction underpriced`, or be silently
+ * dropped with no error receipt. Ethereum/L2 defaults often sit below
  * this floor, so clamp before submitting.
  */
 export function checkMaxFeePerGas(maxFeePerGasGwei) {

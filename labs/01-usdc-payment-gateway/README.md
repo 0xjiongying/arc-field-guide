@@ -26,7 +26,7 @@ DEMO OK: payment verified once, not double-counted.
 
 - **Payment requests** — merchant address, amount, memo; the amount is carried in both decimal views (native 18, ERC-20 6) so nothing rescales by hand downstream.
 - **Unified-balance reconciliation** — `eth_getBalance` and `balanceOf` are checked against each other and displayed as one balance. Disagreement beyond dust truncation throws instead of silently displaying a wrong number.
-- **Fee-floor clamp** — `maxFeePerGas` below Arc's 20 gwei protocol floor is clamped before submission; below-floor transactions are dropped with no error receipt.
+- **Fee-floor clamp** — `maxFeePerGas` below Arc's 20 gwei protocol floor is clamped before submission; below-floor transactions may pend indefinitely, fail as `transaction underpriced`, or drop silently with no error receipt.
 - **Receipt verification** — only system-emitter Transfer logs count toward payment. The ERC-20 contract's parallel Transfer for the same movement is ignored, so merchants are never double-credited.
 - **Deterministic finality** — payment status is `pending → final`. No confirmation counting, no reorg handling.
 

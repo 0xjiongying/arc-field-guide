@@ -7,11 +7,12 @@ USDC on Arc is one balance with two interfaces: native (18 decimals, gas and `ms
 ## Library usage
 
 ```js
+// Not yet published to npm — import from a clone of this repo:
 import {
   checkBalanceConsistency,
   checkMaxFeePerGas,
   filterDepositLogs,
-} from "@arc-field-guide/dual-interface-checker";
+} from "../../packages/dual-interface-checker/src/index.js";
 
 // eth_getBalance (18 decimals) vs balanceOf (6 decimals): same balance.
 const view = checkBalanceConsistency({
@@ -20,7 +21,7 @@ const view = checkBalanceConsistency({
 });
 console.log(view.ok); // true
 
-// Transactions below Arc's 20 gwei floor are silently dropped. Clamp first.
+// Transactions below Arc's 20 gwei floor may pend, fail, or drop silently. Clamp first.
 const fee = checkMaxFeePerGas(1n);
 console.log(fee.ok, fee.clamped); // false 20n
 
